@@ -1,0 +1,39 @@
+server:
+  address: ":2000"  # 🔴 必须有这一行，或者写成 "127.0.0.1:2000"
+  model: "debug"
+# release模式
+#model:release
+# 数据库配置
+db:
+  dialects: mysql
+  host: 127.0.0.1
+  port: 3306
+  db: admin-api
+  username: root
+  password: chen20041129
+  charset: utf8
+#最大空闲数
+  maxIdle: 50
+#最大连接数
+  maxOpen: 150
+
+# redis配置
+redis:
+  address: 127.0.0.1:6379
+  password: 
+
+# log日志配置
+log:
+  path: ./log
+  name: sys
+# 输出控制台
+  model: console
+# 输出到文件
+# model: file
+# 图片地址和ip
+  imageSettings:
+# 本地磁盘地址（默认是E盘）
+  uploadDir: /admin-api/upload/
+# 本地ip地址（线上地址可以更换）
+  imageHost: http://localhost:2000
+
