@@ -1,24 +1,9 @@
-# admin-go-vue
+# admin-vue
 
-## Project setup
-```
-npm install
-```
+Vue2 + ElementUI 前端项目。
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+## 开发
+- 安装：`npm install`
+- 启动：`npm run serve`
+- 打包：`npm run build`
 
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).

@@ -1,0 +1,26 @@
+### OS
+.DS_Store
+Thumbs.db
+
+### IDE
+.idea/
+.vscode/
+
+### Logs
+*.log
+logs/
+log/
+
+### Go
+admin-api/config.yaml
+admin-api/log/
+admin-api/upload/
+admin-api/*.exe
+
+### Node / Vue
+admin-vue/node_modules/
+admin-vue/dist/
+
+### Misc
+*.tmp
+*.swp

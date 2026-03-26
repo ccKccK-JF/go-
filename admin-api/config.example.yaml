@@ -1,0 +1,27 @@
+server:
+  address: ":2000"
+  model: "debug"
+
+db:
+  dialects: mysql
+  host: 127.0.0.1
+  port: 3306
+  db: admin-api
+  username: root
+  password: ""
+  charset: utf8
+  maxIdle: 50
+  maxOpen: 150
+
+redis:
+  address: 127.0.0.1:6379
+  password: ""
+
+log:
+  path: ./log
+  name: sys
+  model: console
+
+imageSettings:
+  uploadDir: /admin-api/upload/
+  imageHost: http://localhost:2000
